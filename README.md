@@ -10,7 +10,7 @@ I develop Model Context Protocol (MCP) servers, proxies and gateways, alongside 
 
 ## 🤖 What I'm building
 
-At Banco do Brasil I work on AI agent systems for AIOps. The agents do root cause analysis on production incidents and open pull requests with fixes. They only work when observability is set up correctly, so I invest in OpenTelemetry instrumentation and MCP tooling. That's also why I contribute upstream to both projects (see below).
+At Banco do Brasil I'm the sole engineer building and running our AI agent systems for AIOps, end to end: design, implementation, deployment and observability. The agents do root cause analysis on production incidents and open pull requests with fixes. They only work when observability is set up correctly, so I invest in OpenTelemetry instrumentation and MCP tooling. That's also why I contribute upstream to both projects (see below).
 
 ## 🛠️ Technical focus
 
