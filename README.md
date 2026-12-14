@@ -26,15 +26,12 @@ Merged fixes and features in widely used observability and developer-tooling pro
 - **OpenTelemetry**
   - [Java instrumentation #20591](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20591): fixed Ktor server context leaking after coroutine suspension
   - [Go #9203](https://github.com/open-telemetry/opentelemetry-go/pull/9203): OTLP/HTTP exporters now decode gzip-compressed responses
-  - [JS #7204](https://github.com/open-telemetry/opentelemetry-js/pull/7204): faster tracer provider registration in the API
   - [Collector releases #1719](https://github.com/open-telemetry/opentelemetry-collector-releases/pull/1719): hardened packaged systemd services
 - **Grafana**
   - [Tempo #8101](https://github.com/grafana/tempo/pull/8101): fixed worker pool shutdown with concurrent jobs
-  - [Grafana #134891](https://github.com/grafana/grafana/pull/134891): transformations preserve saved filters and open bounds
   - [mcp-grafana](https://github.com/grafana/mcp-grafana/pulls?q=is%3Apr+author%3Ajpdefo+is%3Amerged): alerting features (contact points, datasource-managed rules) and dashboard query fixes
-- **Sentry / Yarn**
+- **Sentry**
   - [sentry-javascript #25351](https://github.com/getsentry/sentry-javascript/pull/25351): restored tsx runtime instrumentation
-  - [Yarn Berry #7305](https://github.com/yarnpkg/berry/pull/7305): node-modules linker keeps virtual aliases across locations
 
 ## 💼 Open to opportunities
 
