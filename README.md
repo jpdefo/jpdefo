@@ -8,6 +8,10 @@ I have freelance experience with companies from Canada and the UK.
 
 I develop Model Context Protocol (MCP) servers, proxies and gateways, alongside agent orchestration and automated workflows. Most of my professional development work is maintained under a company-managed GitHub account.
 
+## 🤖 What I'm building
+
+At Banco do Brasil I work on AI agent systems for AIOps. The agents do root cause analysis on production incidents and open pull requests with fixes. They only work when observability is set up correctly, so I invest in OpenTelemetry instrumentation and MCP tooling. That's also why I contribute upstream to both projects (see below).
+
 ## 🛠️ Technical focus
 
 - **Backend and data:** Python, FastAPI, SQL, PySpark and Pandas.
