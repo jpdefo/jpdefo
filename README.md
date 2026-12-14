@@ -17,21 +17,20 @@ I develop Model Context Protocol (MCP) servers, proxies and gateways, alongside 
 
 ## 🌱 Open source
 
-Merged pull requests across external open-source projects in observability, developer tooling, and AI integrations:
+Merged fixes and features in widely used observability and developer-tooling projects ([all merged PRs](https://github.com/pulls?q=is%3Apr+author%3Ajpdefo+is%3Amerged)):
 
-- **OpenTelemetry:**
-  - [`opentelemetry-go#9203`](https://github.com/open-telemetry/opentelemetry-go/pull/9203) — OTLP/HTTP gzip response decoding for trace and metric exporters (Go)
-  - [`opentelemetry-java-instrumentation#20591`](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20591) — Fixed Ktor server context leakage across coroutine suspension (Java/Kotlin)
-  - [`opentelemetry-js#7204`](https://github.com/open-telemetry/opentelemetry-js/pull/7204) — Direct tracer provider registration optimization (TypeScript)
-  - [`opentelemetry-collector-releases#1719`](https://github.com/open-telemetry/opentelemetry-collector-releases/pull/1719) — Hardened packaged Collector systemd services (Security)
-- **Grafana:**
-  - 7 PRs in [`grafana/mcp-grafana`](https://github.com/grafana/mcp-grafana/pulls?q=is%3Apr+author%3Ajpdefo+is%3Amerged) (alerting features, dashboard macro & query fixes, rendering improvements)
-  - [`grafana/grafana#134891`](https://github.com/grafana/grafana/pull/134891) (transformations filter fix), [`grafana/tempo#8101`](https://github.com/grafana/tempo/pull/8101) (worker pool shutdown fix), [`grafana/pyroscope`](https://github.com/grafana/pyroscope/pulls?q=is%3Apr+author%3Ajpdefo+is%3Amerged) (2 docs PRs), and [`grafana/grafana-github-actions#339`](https://github.com/grafana/grafana-github-actions/pull/339)
-- **Sentry, MCP & Tooling:**
-  - [`getsentry/sentry-javascript`](https://github.com/getsentry/sentry-javascript/pulls?q=is%3Apr+author%3Ajpdefo+is%3Amerged) (2 merged PRs: bundler-plugins artifact paths & Node `tsx` instrumentation)
-  - [`modelcontextprotocol/typescript-sdk#3016`](https://github.com/modelcontextprotocol/typescript-sdk/pull/3016) & [`yarnpkg/berry#7305`](https://github.com/yarnpkg/berry/pull/7305)
-
-[View all merged PRs →](https://github.com/pulls?q=is%3Apr+author%3Ajpdefo+is%3Amerged)
+- **OpenTelemetry**
+  - [Java instrumentation #20591](https://github.com/open-telemetry/opentelemetry-java-instrumentation/pull/20591): fixed Ktor server context leaking after coroutine suspension
+  - [Go #9203](https://github.com/open-telemetry/opentelemetry-go/pull/9203): OTLP/HTTP exporters now decode gzip-compressed responses
+  - [JS #7204](https://github.com/open-telemetry/opentelemetry-js/pull/7204): faster tracer provider registration in the API
+  - [Collector releases #1719](https://github.com/open-telemetry/opentelemetry-collector-releases/pull/1719): hardened packaged systemd services
+- **Grafana**
+  - [Tempo #8101](https://github.com/grafana/tempo/pull/8101): fixed worker pool shutdown with concurrent jobs
+  - [Grafana #134891](https://github.com/grafana/grafana/pull/134891): transformations preserve saved filters and open bounds
+  - [mcp-grafana](https://github.com/grafana/mcp-grafana/pulls?q=is%3Apr+author%3Ajpdefo+is%3Amerged): alerting features (contact points, datasource-managed rules) and dashboard query fixes
+- **Sentry / Yarn**
+  - [sentry-javascript #25351](https://github.com/getsentry/sentry-javascript/pull/25351): restored tsx runtime instrumentation
+  - [Yarn Berry #7305](https://github.com/yarnpkg/berry/pull/7305): node-modules linker keeps virtual aliases across locations
 
 ## 💼 Open to opportunities
 
