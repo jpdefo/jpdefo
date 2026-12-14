@@ -37,4 +37,4 @@ Merged fixes and features in widely used observability and developer-tooling pro
 
 I'm open to remote opportunities and international roles with relocation in software engineering, applied AI and data.
 
-Contact me on [LinkedIn](https://www.linkedin.com/in/joaopedrofo/) or [jpdefo1@gmail.com](mailto:jpdefo1@gmail.com).
+Contact me on [LinkedIn](https://www.linkedin.com/in/joaopedrofo/) or [jpdefo7@hotmail.com](mailto:jpdefo7@hotmail.com).
