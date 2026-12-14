@@ -4,7 +4,7 @@
 
 I'm a Software Engineer on the AIOps team at Banco do Brasil. I build Python backend services, observability tooling, and integrations that connect AI agents with data, tools and operational systems.
 
-I have freelance experience with companies from Canada and the UK.
+I have freelance experience with companies from Canada, China and the UK.
 
 I develop Model Context Protocol (MCP) servers, proxies and gateways, alongside agent orchestration and automated workflows. Most of my professional development work is maintained under a company-managed GitHub account.
 
